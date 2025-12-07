@@ -1,0 +1,34 @@
+# Vivado Project Files
+*.jou
+*.log
+*.str
+*.zip
+*.tmp
+
+# Build directories
+.Xil/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.runs/
+
+# Generated files
+*.gen/sources_1/bd/*/hdl/
+*.gen/sources_1/bd/*/synth/
+vivado*.backup.*
+*.debug
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep project file and sources
+!*.xpr
+!*.srcs/
+!*.bd
+!*.v
+!*.vhd
+!*.sv
+!*.xdc
+!*.tcl
